@@ -1,26 +1,22 @@
 # Sistema Acadêmico Orientado a Objetos
 
-## Descrição do Projeto
+Projeto desenvolvido em Java com foco na aplicação prática dos principais conceitos de Programação Orientada a Objetos (POO), incluindo abstração, herança, encapsulamento, polimorfismo, interfaces e estruturas dinâmicas.
 
-Este projeto foi desenvolvido como atividade prática da disciplina de Programação Orientada a Objetos (POO).
+O sistema simula o gerenciamento acadêmico de uma instituição de ensino, permitindo cadastro de alunos, professores e coordenadores, lançamento de notas, autenticação administrativa e geração de relatórios acadêmicos.
 
-O sistema simula uma gestão acadêmica simples de uma instituição de ensino, permitindo:
+Além dos conceitos fundamentais de POO, o projeto também aplica os padrões de projeto Singleton e Factory Method.
+
+---
+
+# Funcionalidades
 
 - Cadastro de alunos
-- Cadastro de professores e coordenadores
+- Cadastro de professores
+- Cadastro de coordenadores
 - Lançamento de notas
 - Cálculo de média geral
 - Login administrativo
 - Listagem da comunidade acadêmica
-
-O projeto utiliza os principais conceitos de Programação Orientada a Objetos:
-
-- Abstração
-- Herança
-- Encapsulamento
-- Polimorfismo
-- Interfaces
-- Estruturas Dinâmicas (ArrayList)
 
 ---
 
@@ -32,57 +28,42 @@ src/
     └── edu/
         └── instituicao/
             ├── model/
-            │   ├── Pessoa.java
-            │   ├── Aluno.java
-            │   ├── Professor.java
-            │   └── Coordenador.java
-            │
             ├── interfaces/
-            │   ├── Avaliavel.java
-            │   └── Autenticavel.java
-            │
             ├── service/
-            │   ├── RelatorioAcademico.java
-            │   └── Secretaria.java
-            │
+            ├── factory/
             └── main/
-                └── Main.java
 
-Como Executar o Projeto
+# Órfão Utilizado
 
-Requisitos
-Java JDK 17 ou superior
-IntelliJ IDEA ou VS Code com extensões Java
+Java
+IntelliJ IDEA
+Programação Orientada a Objetos
+Padrões de projeto
 
-Passos para execução
-Abra o projeto na IDE.
-Localize o arquivo:
-Main.java
-
-Execute o método:
-public static void main(String[] args)
-
-O menu do sistema aparecerá no console.
-Explicação da Classe Abstrata Pessoa
-
-A classe Pessoafoi definida como restrita porque representa apenas uma estrutura genérica de um indivíduo dentro do sistema.
-
-Não faz sentido criar diretamente um objeto do tipo Pessoa, pois todo cadastro obrigatoriamente será um:
-
-Aluno
-Professor
-Coordenador
-
-A abstração foi utilizada para evitar instanciações incorretas e reutilizar atributos e métodos comuns entre as subclasses.
-
-Conceitos de POO Aplicados
+# bolsos Aplicados
 Conceito	aplicação
 Abstração	Classe abstrata Pessoa
 Herança	Aluno, Professor e Coordenador herdam de Pessoa
 Encapsulamento	Atributos privados com getters e setters
 Polimorfismo	Relatório trabalhado com objetos Avaliavel
 Interfaces	Avaliavel e Autenticavel
+Singleton	Secretaria possui instância única
+Método de fábrica	Criação centralizada de pessoas
 Estruturas Dinâmicas	Uso de ArrayList
+
+# Como Executar
+Abra o projeto na IDE.
+Executar uma classe:
+Main.java
+Utilize o menu interativo no console.
+Justificativa da Classe Abstrata Pessoa
+
+A classe Pessoa foi definida como abstrata porque ela representa apenas uma estrutura genérica de indivíduos do sistema.
+
+Não faz sentido criar diretamente um objeto do tipo Pessoa, pois todo cadastro será obrigatoriamente um Aluno, Professor ou Coordenador.
+
+A abstração permite a reutilização de código e evita instanciações indevidas.
+
 Exemplo de Execução
 ===== SISTEMA ACADÊMICO =====
 
@@ -93,12 +74,6 @@ Exemplo de Execução
 5 - Exibir Média Geral
 6 - Login Administrativo
 0 - Sair
+Autor
 
-Escolha: 1
-
-Nome: Alex
-CPF: 123456789
-Email: alex@email.com
-Matrícula: 2025001
-
-Aluno cadastrado!
+Projeto desenvolvido para fins acadêmicos na disciplina de Programação Orientada a Objetos.
