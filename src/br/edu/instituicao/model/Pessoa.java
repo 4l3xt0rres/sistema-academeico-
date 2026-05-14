@@ -6,7 +6,8 @@ public abstract class Pessoa {
     private String cpf;
     private String email;
 
-    public Pessoa(String nome, String cpf, String email)  {
+    public Pessoa(String nome, String cpf, String email) {
+
         this.nome = nome;
         this.cpf = cpf;
         this.email = email;
@@ -16,7 +17,7 @@ public abstract class Pessoa {
         return nome;
     }
 
-    public void setNome(String nome ) {
+    public void setNome(String nome) {
         this.nome = nome;
     }
 
@@ -24,11 +25,11 @@ public abstract class Pessoa {
         return cpf;
     }
 
-    public void setCpf(String cpf ) {
+    public void setCpf(String cpf) {
         this.cpf = cpf;
     }
 
-    public String getEmail( ) {
+    public String getEmail() {
         return email;
     }
 
